@@ -1,0 +1,2 @@
+print("Penes")
+print("Negros")
